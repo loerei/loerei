@@ -92,6 +92,16 @@
 
 ###
 
+<h6 align="center">Or you might also say</h6>
+
+###
+
+<div align="center">
+  <img src="assets/antigravity.svg" height="60" alt="Google Antigravity" />
+</div>
+
+###
+
 <h6 align="center">I'm also familiar with</h6>
 
 ###
